@@ -1,0 +1,20 @@
+{
+  "name": "absl_py",
+  "package": "absl-py",
+  "version": "1.0.0",
+  "title": "مكتبة absl للغة APL",
+  "description": "مكتبة absl للغة APL. كلمات عربية للغة APL تلف حزمة absl.",
+  "entry": "absl_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "absl-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "absl_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-absl_py"
+}
